@@ -1,0 +1,310 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Agência de Viagens</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <div class="logo">
+            MINHA AGÊNCIA
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#viagens">Viagens</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+
+    <section class="hero" id="inicio">
+
+        <h1>Conheça novos destinos</h1>
+
+        <p>
+            Viaje com conforto, segurança e boas experiências.
+        </p>
+
+        <a href="#viagens" class="botao">
+            Ver viagens
+        </a>
+
+    </section>
+
+
+    <!-- PRÓXIMAS VIAGENS -->
+
+    <section id="viagens">
+
+        <h2>Próximas viagens</h2>
+
+        <div class="viagens-container" id="listaViagens">
+
+            <!-- CARDS GERADOS PELO JAVASCRIPT -->
+
+        </div>
+
+    </section>
+
+
+    <!-- SOBRE A AGÊNCIA -->
+
+    <section id="sobre">
+
+        <div class="sobre-conteudo">
+
+            <h2>Sobre nossa agência</h2>
+
+            <p>
+                Conheça nossa história e nossas experiências.
+                Trabalhamos para proporcionar viagens especiais,
+                com conforto, segurança e momentos inesquecíveis.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTATO -->
+
+    <section id="contato" class="contato-section">
+
+        <div class="contato-card">
+
+
+            <!-- LADO ESQUERDO -->
+
+            <div class="contato-esquerda">
+
+                <h2>Entre em contato</h2>
+
+                <p>
+                    Estamos à disposição para ajudar você
+                    a planejar sua próxima viagem.
+                </p>
+
+                <p class="horario">
+                    Atendimento: segunda a sexta,
+                    das 8h às 18h.
+                </p>
+
+                <a
+                    href="https://wa.me/5543998671417?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20pacotes%20de%20viagem."
+                    target="_blank"
+                    rel="noopener"
+                    class="botao-contato-principal">
+
+                    ☎ Falar com nossa equipe
+
+                </a>
+
+            </div>
+
+
+            <!-- LADO DIREITO -->
+
+            <div class="contato-direita">
+
+
+                <div class="contato-item">
+
+                    <span>⌖</span>
+
+                    <div>
+                        <strong>Localização</strong>
+
+                        <p>
+                            Adicione o endereço da agência
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contato-item">
+
+                    <span>✉</span>
+
+                    <div>
+                        <strong>E-mail</strong>
+
+                        <p>
+                            Adicione o e-mail da agência
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contato-item">
+
+                    <span>☎</span>
+
+                    <div>
+                        <strong>Telefone / WhatsApp</strong>
+
+                        <p>
+                            (43) 99867-1417
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contato-item">
+
+                    <span>◎</span>
+
+                    <div>
+                        <strong>Instagram</strong>
+
+                        <p>
+                            Adicione o Instagram da agência
+                        </p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <p>
+            © 2026 Minha Agência de Viagens.
+            Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+
+    <!-- MODAL DO ROTEIRO -->
+
+    <div class="modal-fundo" id="modalRoteiro">
+
+        <div class="modal-roteiro">
+
+            <button
+                class="fechar-modal"
+                id="fecharModal">
+
+                ×
+
+            </button>
+
+
+            <!-- FOTO DA VIAGEM -->
+
+            <img
+                id="modalFoto"
+                src=""
+                alt="Destino da viagem">
+
+
+            <div class="modal-conteudo">
+
+
+                <!-- INFORMAÇÕES -->
+
+                <span
+                    id="modalStatus"
+                    class="status-viagem">
+                </span>
+
+
+                <h2 id="modalNome"></h2>
+
+
+                <p id="modalData"></p>
+
+
+                <p id="modalDescricao"></p>
+
+
+
+                <!-- ROTEIRO -->
+
+                <h3>ROTEIRO</h3>
+
+                <div id="modalRoteiroTexto"></div>
+
+
+
+                <!-- VALORES -->
+
+                <h3>VALORES</h3>
+
+                <div id="modalValores"></div>
+
+
+
+                <!-- INCLUSOS -->
+
+                <h3>INCLUI</h3>
+
+                <div id="modalInclusos"></div>
+
+
+
+                <!-- NÃO INCLUSOS -->
+
+                <h3>NÃO INCLUI</h3>
+
+                <div id="modalNaoInclusos"></div>
+
+
+
+                <!-- CONTATO DA VIAGEM -->
+
+                <a
+                    id="modalContato"
+                    href="#"
+                    target="_blank"
+                    rel="noopener">
+
+                    ☎ Falar no WhatsApp
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

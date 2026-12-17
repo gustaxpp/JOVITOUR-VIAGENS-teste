@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes da viagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">MINHA AGÊNCIA</div>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="index.html#viagens">Viagens</a>
+            <a href="index.html#sobre">Sobre</a>
+            <a href="index.html#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="detalhes-viagem">
+
+        <a href="index.html#viagens" class="voltar">
+            ← Voltar para viagens
+        </a>
+
+        <img id="fotoViagem" class="foto-detalhe" src="" alt="">
+
+        <section class="conteudo-detalhe">
+
+            <span id="dataViagem" class="data-viagem"></span>
+
+            <h1 id="nomeViagem"></h1>
+
+            <p id="descricaoViagem"></p>
+
+            <h2>Roteiro da viagem</h2>
+            <div id="roteiroViagem"></div>
+
+            <div class="colunas-detalhes">
+
+                <div>
+                    <h2>O que está incluso</h2>
+                    <div id="inclusos"></div>
+                </div>
+
+                <div>
+                    <h2>O que não está incluso</h2>
+                    <div id="naoInclusos"></div>
+                </div>
+
+            </div>
+
+            <div class="preco-detalhe">
+                <span>Valor por pessoa</span>
+                <strong id="precoViagem"></strong>
+                <a id="botaoWhatsApp" href="#" target="_blank">
+                    Tenho interesse nesta viagem
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

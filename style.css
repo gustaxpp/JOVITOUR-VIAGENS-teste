@@ -1,0 +1,659 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8f5;
+    color: #24352c;
+}
+
+a {
+    transition: 0.3s;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 8%;
+
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 2px 12px #00000008;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #214d39;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #24352c;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #279b83;
+}
+
+
+/* =====================================
+   BANNER PRINCIPAL
+===================================== */
+
+.hero {
+    min-height: 480px;
+
+    padding: 130px 8%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+        linear-gradient(#0008, #0008),
+        url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1")
+        center/cover;
+
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+
+    background: #d7a64a;
+    color: white;
+
+    padding: 14px 25px;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background: #b98a32;
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   SEÇÃO DE VIAGENS
+===================================== */
+
+#viagens {
+    padding: 80px 8%;
+    scroll-margin-top: 85px;
+}
+
+#viagens h2 {
+    font-size: 32px;
+    color: #214d39;
+    margin-bottom: 35px;
+}
+
+.viagens-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =====================================
+   CARDS DAS VIAGENS
+===================================== */
+
+.card-viagem {
+    background: white;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 20px #00000012;
+
+    transition: 0.3s;
+}
+
+.card-viagem:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 30px #00000018;
+}
+
+.card-viagem img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    margin-bottom: 15px;
+
+    color: #66736b;
+    font-size: 14px;
+}
+
+.card-info strong {
+    color: #214d39;
+    font-size: 18px;
+}
+
+
+/* BOTÕES DOS CARDS */
+
+.botoes-viagem {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.botoes-viagem a,
+.botoes-viagem button {
+    border: none;
+
+    padding: 12px 16px;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.botao-roteiro {
+    background: #214d39;
+    color: white;
+}
+
+.botao-roteiro:hover {
+    background: #173b2a;
+}
+
+.botao-contato {
+    background: #279b83;
+    color: white;
+}
+
+.botao-contato:hover {
+    background: #207b69;
+}
+
+
+/* =====================================
+   SOBRE A AGÊNCIA
+===================================== */
+
+#sobre {
+    padding: 80px 8%;
+
+    background: #edf2ed;
+
+    scroll-margin-top: 85px;
+}
+
+.sobre-conteudo {
+    max-width: 1000px;
+    margin: auto;
+}
+
+#sobre h2 {
+    font-size: 32px;
+    color: #214d39;
+    margin-bottom: 20px;
+}
+
+#sobre p {
+    max-width: 650px;
+
+    color: #647067;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   SEÇÃO DE CONTATO
+===================================== */
+
+.contato-section {
+    background: #101d18;
+
+    padding: 90px 8%;
+
+    scroll-margin-top: 85px;
+}
+
+
+/* CARD CENTRALIZADO */
+
+.contato-card {
+    max-width: 1000px;
+    min-height: 290px;
+
+    margin: 0 auto;
+    padding: 45px;
+
+    background: #21695b;
+
+    border-radius: 18px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+    gap: 50px;
+
+    color: white;
+
+    box-shadow: 0 15px 40px #00000020;
+}
+
+
+/* LADO ESQUERDO */
+
+.contato-esquerda h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contato-esquerda p {
+    line-height: 1.7;
+}
+
+.horario {
+    margin-top: 15px;
+
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+
+/* BOTÃO PRINCIPAL */
+
+.botao-contato-principal {
+    display: inline-block;
+
+    margin-top: 25px;
+    padding: 13px 22px;
+
+    border: 1px solid white;
+    border-radius: 30px;
+
+    color: white;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.botao-contato-principal:hover {
+    background: white;
+    color: #21695b;
+}
+
+
+/* LADO DIREITO */
+
+.contato-direita {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contato-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.contato-item > span {
+    font-size: 22px;
+}
+
+.contato-item strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contato-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    background: #101d18;
+
+    color: #aab8b0;
+
+    text-align: center;
+
+    padding: 30px;
+
+    font-size: 13px;
+
+    border-top: 1px solid #ffffff15;
+}
+
+
+/* =====================================
+   MODAL DO ROTEIRO
+===================================== */
+
+.modal-fundo {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    backdrop-filter: blur(5px);
+
+    z-index: 9999;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.modal-fundo.ativo {
+    display: flex;
+}
+
+
+/* JANELA */
+
+.modal-roteiro {
+    background: #17251f;
+    color: white;
+
+    width: 100%;
+    max-width: 510px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    border-radius: 12px;
+
+    position: relative;
+}
+
+
+/* FOTO DO ROTEIRO */
+
+.modal-roteiro > img {
+    width: 100%;
+    height: 280px;
+
+    object-fit: cover;
+}
+
+
+/* CONTEÚDO DO MODAL */
+
+.modal-conteudo {
+    padding: 22px;
+}
+
+.modal-conteudo h2 {
+    color: #83b9dc;
+
+    margin: 12px 0;
+
+    font-size: 24px;
+}
+
+.modal-conteudo h3 {
+    color: #43b39a;
+
+    font-size: 14px;
+
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+
+.modal-conteudo p,
+.modal-conteudo li {
+    color: #e0e8e3;
+
+    line-height: 1.7;
+
+    font-size: 14px;
+}
+
+.modal-conteudo ul {
+    padding-left: 20px;
+}
+
+.modal-conteudo li {
+    margin-bottom: 7px;
+}
+
+
+/* BOTÃO FECHAR */
+
+.fechar-modal {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    z-index: 2;
+
+    border: none;
+
+    background: #17251fbb;
+    color: white;
+
+    font-size: 27px;
+
+    width: 35px;
+    height: 35px;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+}
+
+.fechar-modal:hover {
+    background: #279b83;
+}
+
+
+/* STATUS DA VIAGEM */
+
+.status-viagem {
+    color: #43b39a;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* BOTÃO WHATSAPP DO MODAL */
+
+#modalContato {
+    display: block;
+
+    background: #279b83;
+    color: white;
+
+    text-decoration: none;
+    text-align: center;
+
+    padding: 15px;
+
+    border-radius: 30px;
+
+    margin-top: 30px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+#modalContato:hover {
+    background: #21846f;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .viagens-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contato-card {
+        gap: 30px;
+        padding: 35px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 90px 8%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .viagens-container {
+        grid-template-columns: 1fr;
+    }
+
+    #viagens {
+        padding: 55px 6%;
+    }
+
+    #sobre {
+        padding: 55px 6%;
+    }
+
+    .contato-section {
+        padding: 55px 5%;
+    }
+
+    .contato-card {
+        grid-template-columns: 1fr;
+
+        padding: 30px 22px;
+
+        gap: 35px;
+    }
+
+    .contato-esquerda h2 {
+        font-size: 26px;
+    }
+
+    .modal-roteiro > img {
+        height: 210px;
+    }
+
+    .modal-conteudo {
+        padding: 18px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .botoes-viagem {
+        flex-direction: column;
+    }
+
+    .botoes-viagem a,
+    .botoes-viagem button {
+        text-align: center;
+        width: 100%;
+    }
+
+}

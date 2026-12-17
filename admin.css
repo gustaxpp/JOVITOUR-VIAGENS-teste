@@ -1,0 +1,473 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde-escuro: #173d32;
+    --verde: #246b55;
+    --verde-claro: #e8f2ed;
+    --dourado: #c9a45c;
+    --fundo: #f5f7f5;
+    --texto: #26352e;
+    --cinza: #78837d;
+    --branco: #ffffff;
+    --borda: #e5eae6;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* LOGIN */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #173d32, #285e4d);
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 410px;
+    padding: 45px 35px;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.login-card h1 {
+    color: var(--verde-escuro);
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.login-card > p {
+    color: var(--cinza);
+    margin-bottom: 35px;
+}
+
+.login-card label,
+.campo label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.login-card input,
+.campo input,
+.campo textarea,
+.campo select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+    color: var(--texto);
+    font-family: inherit;
+}
+
+.login-card input:focus,
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus {
+    border-color: var(--verde);
+}
+
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--verde);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: var(--verde-escuro);
+}
+
+#mensagemLogin,
+#mensagemViagem {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* PAINEL */
+
+.painel {
+    min-height: 100vh;
+    display: flex;
+}
+
+.menu-lateral {
+    width: 250px;
+    background: var(--verde-escuro);
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.menu-lateral h2 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.menu-lateral > p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #b9cfc3;
+    margin-bottom: 45px;
+}
+
+.menu-lateral nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-item {
+    padding: 14px;
+    border: none;
+    background: transparent;
+    color: #d6e2dc;
+    text-align: left;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.menu-item:hover,
+.menu-item.ativo {
+    background: var(--verde);
+    color: white;
+}
+
+.botao-sair {
+    margin-top: auto;
+    padding: 13px;
+    border: 1px solid #ffffff50;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+/* CONTEÚDO */
+
+.conteudo-admin {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+.topo-admin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 45px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.topo-admin h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.topo-admin p,
+.titulo-secao p {
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+.topo-admin span {
+    background: var(--verde-claro);
+    color: var(--verde);
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.secao-admin h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* CARDS */
+
+.cards-resumo {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card-resumo {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.card-resumo span {
+    display: block;
+    color: var(--cinza);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card-resumo strong {
+    font-size: 32px;
+    color: var(--verde-escuro);
+}
+
+/* LISTA DE VIAGENS */
+
+.titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.titulo-secao h2 {
+    margin-bottom: 7px;
+}
+
+.titulo-secao button,
+.acoes-formulario button[type="submit"] {
+    background: var(--verde);
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.lista-admin {
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+}
+
+/* FORMULÁRIO */
+
+.form-viagem {
+    max-width: 850px;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.acoes-formulario button {
+    padding: 13px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.acoes-formulario button[type="button"] {
+    border: 1px solid var(--borda);
+    background: white;
+    color: var(--texto);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+    .painel {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .menu-lateral > p {
+        margin-bottom: 20px;
+    }
+
+    .menu-lateral nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .botao-sair {
+        margin-top: 20px;
+    }
+
+    .conteudo-admin {
+        padding: 25px 18px;
+    }
+
+    .cards-resumo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .topo-admin,
+    .titulo-secao {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-viagem {
+        padding: 20px;
+    }
+}
+
+[hidden] {
+    display: none !important;
+}
+ 
+
+/* =====================================
+   BOTÕES DE EDITAR E EXCLUIR VIAGEM
+===================================== */
+
+.btn-editar,
+.btn-excluir {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 8px 8px 8px 0;
+    transition: all 0.25s ease;
+}
+
+.btn-editar {
+    background: #246b55;
+    color: #ffffff;
+}
+
+.btn-editar:hover {
+    background: #194f3e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(36, 107, 85, 0.2);
+}
+
+.btn-excluir {
+    background: #fff0f0;
+    color: #d93636;
+    border: 1px solid #ffd0d0;
+}
+
+.btn-excluir:hover {
+    background: #d93636;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(217, 54, 54, 0.15);
+}
+
+.btn-editar:disabled,
+.btn-excluir:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =====================================
+   SELETOR DE FOTO PERSONALIZADO
+===================================== */
+
+#imagem {
+    width: 100%;
+    padding: 12px;
+    background: #f8faf9;
+    border: 1px dashed #a8bdb4;
+    border-radius: 10px;
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+#imagem:hover {
+    border-color: #246b55;
+    background: #f0f7f3;
+}
+
+#imagem::file-selector-button {
+    background: #246b55;
+    color: #ffffff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    margin-right: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+#imagem::file-selector-button:hover {
+    background: #194f3e;
+}
+
+/* =====================================
+   TEXTO DE AJUDA DO UPLOAD
+===================================== */
+
+.campo small {
+    display: block;
+    margin-top: 8px;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   RESPONSIVIDADE DOS BOTÕES
+===================================== */
+
+@media (max-width: 600px) {
+    .btn-editar,
+    .btn-excluir {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+
+    #imagem {
+        font-size: 12px;
+    }
+}

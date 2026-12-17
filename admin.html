@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração | JoviTour Viagens</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <!-- TELA DE LOGIN -->
+    <section id="telaLogin" class="login-container">
+        <div class="login-card">
+            <h1>JoviTour</h1>
+            <p>Painel administrativo</p>
+
+            <form id="formLogin">
+                <label for="senha">Senha de administrador</label>
+                <input
+                    type="password"
+                    id="senha"
+                    placeholder="Digite sua senha"
+                    required
+                >
+                <button type="submit">Entrar no painel</button>
+                <p id="mensagemLogin"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- PAINEL ADMINISTRATIVO -->
+    <div id="painelAdmin" class="painel" hidden>
+
+        <aside class="menu-lateral">
+            <h2>JoviTour</h2>
+            <p>ADMINISTRAÇÃO</p>
+
+            <nav>
+                <button class="menu-item ativo" data-secao="inicio">
+                    Visão geral
+                </button>
+
+                <button class="menu-item" data-secao="viagens">
+                    Viagens
+                </button>
+
+                <button class="menu-item" data-secao="novaViagem">
+                    Cadastrar viagem
+                </button>
+            </nav>
+
+            <button id="btnSair" class="botao-sair">
+                Sair do painel
+            </button>
+        </aside>
+
+        <main class="conteudo-admin">
+
+            <header class="topo-admin">
+                <div>
+                    <h1>Painel administrativo</h1>
+                    <p>Gerencie os pacotes de viagem da agência.</p>
+                </div>
+                <span>Administrador</span>
+            </header>
+
+            <!-- VISÃO GERAL -->
+            <section id="secaoInicio" class="secao-admin">
+                <h2>Visão geral</h2>
+
+                <div class="cards-resumo">
+                    <div class="card-resumo">
+                        <span>Total de viagens</span>
+                        <strong id="totalViagens">0</strong>
+                    </div>
+
+                    <div class="card-resumo">
+                        <span>Publicadas</span>
+                        <strong id="viagensPublicadas">0</strong>
+                    </div>
+
+                    <div class="card-resumo">
+                        <span>Rascunhos</span>
+                        <strong id="viagensRascunho">0</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LISTA DE VIAGENS -->
+            <section id="secaoViagens" class="secao-admin" hidden>
+                <div class="titulo-secao">
+                    <div>
+                        <h2>Minhas viagens</h2>
+                        <p>Gerencie todos os pacotes cadastrados.</p>
+                    </div>
+
+                    <button id="btnNovaViagem">
+                        + Nova viagem
+                    </button>
+                </div>
+
+                <div id="listaAdminViagens" class="lista-admin">
+                    <p>Nenhuma viagem cadastrada.</p>
+                </div>
+            </section>
+
+            <!-- CADASTRO E EDIÇÃO DE VIAGEM -->
+            <section id="secaoNovaViagem" class="secao-admin" hidden>
+
+                <h2 id="tituloFormulario">Cadastrar nova viagem</h2>
+
+                <form id="formViagem" class="form-viagem">
+
+                    <input type="hidden" id="viagemId">
+
+                    <div class="campo">
+                        <label for="destino">Destino da viagem</label>
+                        <input
+                            type="text"
+                            id="destino"
+                            required
+                            placeholder="Ex: Foz do Iguaçu"
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="data">Data de saída</label>
+                        <input type="date" id="data" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="dataRetorno">Data de retorno</label>
+                        <input type="date" id="dataRetorno" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="preco">Valor por pessoa (R$)</label>
+                        <input
+                            type="number"
+                            id="preco"
+                            min="0"
+                            step="0.01"
+                            required
+                            placeholder="849"
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="imagem">Foto da viagem</label>
+                        <input
+                            type="file"
+                            id="imagem"
+                            accept="image/jpeg,image/png,image/webp"
+                        >
+                        <small>
+                            Selecione uma foto JPG, PNG ou WEBP.
+                            Ao editar, deixe vazio para manter a foto atual.
+                        </small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="descricao">Descrição da viagem</label>
+                        <textarea
+                            id="descricao"
+                            rows="4"
+                            placeholder="Apresente o destino..."
+                        ></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="roteiro">Roteiro</label>
+                        <textarea
+                            id="roteiro"
+                            rows="5"
+                            placeholder="Descreva o roteiro da viagem..."
+                        ></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="inclusos">O que está incluso?</label>
+                        <textarea
+                            id="inclusos"
+                            rows="4"
+                            placeholder="Transporte, hospedagem..."
+                        ></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="naoInclusos">O que não está incluso?</label>
+                        <textarea
+                            id="naoInclusos"
+                            rows="3"
+                            placeholder="Despesas pessoais..."
+                        ></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label for="status">Status da viagem</label>
+                        <select id="status">
+                            <option value="rascunho">Salvar como rascunho</option>
+                            <option value="publicado">Publicar no site</option>
+                        </select>
+                    </div>
+
+                    <div class="acoes-formulario">
+                        <button type="button" id="btnCancelar">
+                            Cancelar
+                        </button>
+
+                        <button type="submit" id="btnSalvarViagem">
+                            Salvar viagem
+                        </button>
+                    </div>
+
+                    <p id="mensagemViagem"></p>
+
+                </form>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
